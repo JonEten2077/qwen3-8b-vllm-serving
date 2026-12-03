@@ -1,7 +1,6 @@
 # Qwen3-8B Inference Server on 2× NVIDIA T4
 
-[![Kaggle Notebook](https://shields.io)](https://kaggle.com)
-[![License](https://shields.io)](https://opensource.org)
+Public Kaggle notebook: https://www.kaggle.com/code/joneten2077/notebookac7d4cd52d
 
 High-throughput, SLA-compliant inference server for **Qwen3-8B** running on dual NVIDIA T4 GPUs (PCIe) without NVLink.
 
