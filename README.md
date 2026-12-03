@@ -1,6 +1,6 @@
 # Qwen3-8B Inference Server on 2× NVIDIA T4
 
-- **Публичный Kaggle-ноутбук с воспроизводимым запуском:** https://kaggle.com
+- **Публичный Kaggle-ноутбук с воспроизводимым запуском:** https://www.kaggle.com/code/joneten2077/notebookac7d4cd52d
 
 ## 1. Описание архитектуры, источника весов и лицензий
 - **Модель и источник весов:** `Qwen/Qwen3-8B` (официальные веса в `FP16`, источник: Kaggle Model [`manojkumarcs28/qwen3-8b`](https://kaggle.com) / Hugging Face [`Qwen/Qwen3-8B`](https://huggingface.co), лицензия **Apache-2.0**). Веса используются без модификации для сохранения точности `75.3%` на MMLU-Pro STEM (порог ≥ 72.3%).
